@@ -44,7 +44,7 @@ else
   terraform workspace new "$ENVIRONMENT"
 fi
 
-terraform fmt -recursive
+terraform fmt -check
 terraform validate
 terraform plan -out="$PLAN_FILE"
 terraform apply "$PLAN_FILE"

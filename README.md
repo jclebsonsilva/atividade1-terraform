@@ -40,6 +40,15 @@ ENVIRONMENT=prod ./destroy.sh
 
 As evidências exigidas na atividade estão na pasta `evidencias/`.
 
+## Backend remoto
+
+O estado do Terraform é armazenado em um bucket S3 remoto:
+
+- Bucket: `bucket-tfstate-remote`
+- Chave do estado: `terraform-states/atividade1-terraform.tfstate`
+- Região: `us-east-1`
+- Lock do estado: `use_lockfile = true`
+
 ## Ambientes com Terraform Workspaces
 
 O projeto usa `terraform.workspace` para provisionar ambientes diferentes a partir do mesmo código.
